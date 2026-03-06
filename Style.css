@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0; }
+
+html, body {
+    overflow: hidden;
+    line-height: normal; }
+
+/* -------------------- */
+
+.Section {
+    display: flex;
+    height: 100vh; }
+
+.Section:nth-child(1) { background: #2ecc71; }
+.Section:nth-child(2) { background: #e74c3c; }
+.Section:nth-child(3) { background: #e74c3c; }
+
+/* -------------------- */
+
+.Navbar {
+    display: flex;
+    width: 10%;
+    height: inherit;
+
+    color: black;
+    font-size: 3em;
+    padding: 20px 15px;
+
+    writing-mode: vertical-lr;
+    transform: rotatez(180deg); }
+
+.Content {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    width: 90%;
+    height: inherit;
+
+    color: white;
+    padding: 30px 50px;
+    background: #202020;
+
+    justify-content: center; }
+
+/* -------------------- */
+
+.Card-BG {
+    padding: 10px 15px;
+    border-radius: .5em;
+    background: #1a1a1a; }
+
+.Content-Heading {
+    font-size: 1.5em;
+    margin-bottom: 10px; }
+
+.Card {
+    padding: 5px 10px;
+    background: #202020;
+}
